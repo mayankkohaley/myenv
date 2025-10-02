@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+
+echo "Installing ruby"
+brew update
+brew install rbenv ruby-build
+# zshrc has the config to work with rbenv
+rbenv install 3.4.6
+rbenv global 3.4.6
