@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 
 echo "Installing Command Line Tools"
-brew install jq tldr gh tree
+brew install jq tldr gh tree ripgrep
