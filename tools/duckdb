@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+echo "Installing duckdb - best analytics database"
+curl https://install.duckdb.org | sh

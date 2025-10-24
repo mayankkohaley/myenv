@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+echo "Installing python"
+brew install python3
+
+echo "Installing uv - python package manager"
+curl -LsSf https://astral.sh/uv/install.sh | sh
