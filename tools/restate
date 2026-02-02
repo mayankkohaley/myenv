@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+echo "Installing restate..."
+brew install restatedev/tap/restate-server restatedev/tap/restate
